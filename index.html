@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91蘑菇制工厂 | 菌菇深加工与创意食材定制</title>
+<meta name="description" content="91蘑菇制工厂专注菌菇深加工与创意食材定制，从原料筛选到鲜制出品，提供干制菌菇、调味菌酱与季节限定菌菇礼盒，服务餐饮与家庭厨房。">
+<meta name="keywords" content="91蘑菇制工厂,菌菇深加工,菌菇食材,调味菌酱,菌菇礼盒">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.91mushroom-factory.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="91蘑菇制工厂 | 菌菇深加工与创意食材定制">
+<meta property="og:description" content="91蘑菇制工厂专注菌菇深加工与创意食材定制，从原料筛选到鲜制出品。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "91蘑菇制工厂",
+  "alternateName": "91蘑菇制工厂",
+  "url": "https://www.91mushroom-factory.example/",
+  "description": "菌菇深加工与创意食材定制品牌，提供干制菌菇、调味菌酱与季节菌菇礼盒。",
+  "foundingDate": "2016",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "福建",
+    "addressLocality": "古田",
+    "streetAddress": "菌都产业园 91 号"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-000-9191",
+    "contactType": "customer service"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#2f6b4f;
+    --brand-deep:#1f4a37;
+    --brand-soft:#e4efe7;
+    --accent:#c9762c;
+    --accent-soft:#f7e8d8;
+    --ink:#1d2723;
+    --ink-2:#45544d;
+    --line:#d7e2da;
+    --bg:#f4f7f4;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(31,74,55,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover,a:focus{color:var(--accent);}
+  ul{margin:0;padding:0;list-style:none;}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+  h1{font-size:clamp(1.8rem,4.2vw,3rem);letter-spacing:.02em;}
+  h2{font-size:clamp(1.35rem,2.6vw,2rem);color:var(--brand-deep);}
+  h3{font-size:clamp(1.05rem,1.8vw,1.25rem);color:var(--ink);}
+  p{margin:0 0 1em;color:var(--ink-2);}
+  .wrap{width:min(1140px,92vw);margin:0 auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:200;}
+  .skip:focus{left:8px;top:8px;border-radius:8px;color:#fff;}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(244,247,244,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);white-space:nowrap;}
+  .logo .dot{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#7fb894,var(--brand));box-shadow:inset 0 -4px 8px rgba(0,0,0,.15);flex:none;}
+  nav.main{margin-left:auto;}
+  nav.main ul{display:flex;gap:.2rem;flex-wrap:wrap;}
+  nav.main a{padding:.45rem .7rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);transition:background .2s,color .2s;}
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+  .nav-tools{display:flex;align-items:center;gap:.5rem;}
+  .search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.2rem .3rem .2rem .8rem;}
+  .search-box input{border:0;outline:0;background:transparent;font-size:.9rem;width:9.5rem;padding:.35rem 0;color:var(--ink);}
+  .search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .8rem;cursor:pointer;font-size:.85rem;}
+  .search-box button:hover{background:var(--brand-deep);}
+  .burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;width:42px;height:38px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;margin-left:auto;}
+  .burger span{display:block;width:18px;height:2px;background:var(--brand-deep);border-radius:2px;}
+
+  /* hero */
+  .hero{padding:clamp(2rem,5vw,4rem) 0 clamp(1.5rem,3vw,2.4rem);}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;}
+  .hero .eyebrow{display:inline-block;background:var(--accent-soft);color:#8a4a11;font-size:.82rem;font-weight:600;padding:.3rem .85rem;border-radius:999px;letter-spacing:.06em;margin-bottom:1rem;}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+  .btn{display:inline-block;border-radius:999px;padding:.7rem 1.4rem;font-weight:600;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;border:1px solid transparent;cursor:pointer;}
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+  .btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);color:#fff;transform:translateY(-2px);}
+  .btn-ghost{border-color:var(--brand);color:var(--brand-deep);background:#fff;}
+  .btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-soft);color:var(--brand-deep);transform:translateY(-2px);}
+  .hero-figure{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);}
+  .hero-figure img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+  .hero-badge{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);border-radius:12px;padding:.6rem .9rem;font-size:.8rem;color:var(--ink-2);box-shadow:var(--shadow);}
+  .hero-badge strong{color:var(--brand-deep);display:block;font-size:1rem;}
+
+  /* stats strip */
+  .stats{background:var(--brand-deep);color:#eaf3ec;border-radius:var(--radius);margin-top:clamp(1.6rem,4vw,2.6rem);padding:1.2rem 1rem;}
+  .stats ul{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+  .stats b{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);color:#fff;}
+  .stats span{font-size:.85rem;opacity:.88;}
+
+  /* sections */
+  section.block{padding:clamp(2.4rem,6vw,4.2rem) 0;}
+  .sec-head{max-width:760px;margin-bottom:1.8rem;}
+  .sec-head p{font-size:1.02rem;}
+  .sec-head .tag{display:inline-block;font-size:.78rem;letter-spacing:.12em;color:var(--accent);font-weight:700;margin-bottom:.4rem;}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;}
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd3c4;}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card-body{padding:1.05rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+  .card-body h3{margin-bottom:.4rem;}
+  .card-body p{font-size:.93rem;margin-bottom:.9rem;}
+  .chip{display:inline-block;font-size:.75rem;font-weight:600;color:var(--brand-deep);background:var(--brand-soft);border-radius:999px;padding:.18rem .6rem;margin-bottom:.55rem;align-self:flex-start;}
+  .card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.85rem;color:var(--ink-2);}
+  .like-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .7rem;font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;color:var(--ink-2);transition:background .18s,color .18s,border-color .18s;}
+  .like-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .like-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#8a4a11;}
+
+  /* process */
+  .process{background:linear-gradient(180deg,#eaf2ec,#f4f7f4);}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step;}
+  .step{background:#fff;border-radius:var(--radius);padding:1.2rem;border:1px solid var(--line);position:relative;transition:transform .2s,box-shadow .2s;}
+  .step:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .step::before{counter-increment:step;content:counter(step,decimal-leading-zero);display:inline-block;font-weight:800;color:var(--accent);font-size:.9rem;margin-bottom:.5rem;letter-spacing:.1em;}
+  .step h3{font-size:1rem;margin-bottom:.35rem;}
+  .step p{font-size:.88rem;margin:0;}
+
+  /* filter & products */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center;}
+  .filter-bar span.label{font-size:.86rem;color:var(--ink-2);margin-right:.2rem;}
+  .fbtn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;font-size:.86rem;cursor:pointer;color:var(--ink-2);transition:all .18s;}
+  .fbtn:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .fbtn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .empty-tip{display:none;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;color:var(--ink-2);font-size:.92rem;}
+  .prod.hidden{display:none;}
+
+  /* story / split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center;}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .quote{border-left:4px solid var(--accent);padding:.4rem 0 .4rem 1rem;color:var(--ink);font-style:normal;font-weight:500;}
+
+  /* news list */
+  .news-list{display:grid;gap:.9rem;}
+  .news-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem;display:flex;gap:1rem;align-items:flex-start;transition:box-shadow .2s,border-color .2s;}
+  .news-item:hover{box-shadow:var(--shadow);border-color:#bcd3c4;}
+  .news-item time{flex:none;font-size:.8rem;color:var(--accent);font-weight:700;background:var(--accent-soft);border-radius:8px;padding:.3rem .55rem;white-space:nowrap;}
+  .news-item h3{font-size:1rem;margin:0 0 .2rem;}
+  .news-item p{font-size:.88rem;margin:0;}
+
+  /* faq */
+  .faq{max-width:860px;margin:0 auto;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;}
+  .faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;}
+  .faq-q:hover{background:var(--brand-soft);}
+  .faq-q .ico{flex:none;transition:transform .22s;color:var(--brand);font-weight:800;}
+  .faq-q[aria-expanded="true"] .ico{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;font-size:.92rem;}
+  .faq-a p{padding:0 1.1rem 1rem;margin:0;}
+
+  /* contact */
+  .contact{background:var(--brand-deep);color:#e7f0ea;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);}
+  .contact h2{color:#fff;}
+  .contact p{color:#cfe0d5;}
+  .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start;}
+  .contact ul.info li{padding:.45rem 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:.94rem;}
+  .contact ul.info li strong{color:#fff;display:inline-block;min-width:5.4em;}
+  .form-row{display:grid;gap:.7rem;}
+  .form-row input,.form-row textarea,.form-row select{width:100%;padding:.65rem .8rem;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font-family:inherit;font-size:.92rem;outline:none;}
+  .form-row input::placeholder,.form-row textarea::placeholder{color:#a9c4b4;}
+  .form-row input:focus,.form-row textarea:focus,.form-row select:focus{border-color:var(--accent);background:rgba(255,255,255,.14);}
+  .form-row select option{color:#1d2723;}
+  .form-row .btn-primary{background:var(--accent);width:100%;}
+  .form-row .btn-primary:hover{background:#a95f1f;}
+
+  /* footer */
+  footer.site{background:#16221c;color:#9fb6a8;padding:2.4rem 0 1.4rem;margin-top:0;font-size:.9rem;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  footer.site h3{color:#e7f0ea;font-size:.95rem;margin-bottom:.7rem;}
+  footer.site a{color:#9fb6a8;}
+  footer.site a:hover{color:#fff;}
+  footer.site ul li{padding:.22rem 0;}
+  .foot-bottom{border-top:1px solid #2a3a31;margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;align-items:center;font-size:.82rem;}
+  .copy-btn,.share-btn{background:transparent;border:1px solid #2f4439;color:#9fb6a8;border-radius:999px;padding:.3rem .8rem;font-size:.8rem;cursor:pointer;margin-left:.4rem;font-family:inherit;}
+  .copy-btn:hover,.share-btn:hover{color:#fff;border-color:#5e7f6c;}
+
+  /* toast & modal & backtop */
+  .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;box-shadow:var(--shadow);}
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal-mask{position:fixed;inset:0;background:rgba(20,30,25,.55);display:none;align-items:center;justify-content:center;padding:1rem;z-index:400;}
+  .modal-mask.show{display:flex;}
+  .modal{background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.5rem;box-shadow:var(--shadow);position:relative;animation:pop .22s ease;}
+  @keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+  .modal h3{margin-bottom:.5rem;color:var(--brand-deep);}
+  .modal p{font-size:.92rem;}
+  .modal .close{position:absolute;right:.8rem;top:.7rem;border:0;background:var(--brand-soft);color:var(--brand-deep);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;line-height:1;}
+  .modal .close:hover{background:#c9dccf;}
+  #backTop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;}
+  #backTop.show{opacity:1;pointer-events:auto;}
+  #backTop:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+  :focus-visible{outline:3px solid #c9762c;outline-offset:2px;}
+
+  @media (max-width:1024px){
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .steps{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-figure{order:-1;}
+    .contact-grid{grid-template-columns:1fr;}
+    .split{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    .search-box{display:none;}
+    .burger{display:flex;}
+    nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 0;}
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:0;width:min(1140px,92vw);margin:0 auto;}
+    nav.main a{display:block;padding:.7rem .4rem;border-radius:8px;}
+    .stats ul{grid-template-columns:repeat(2,1fr);}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    .steps{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .news-item{flex-direction:column;gap:.4rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="91蘑菇制工厂 首页">
+      <span class="dot" aria-hidden="true"></span>
+      91蘑菇制工厂
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于工厂</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#process">工艺流程</a></li>
+        <li><a href="#story">菌菇笔记</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索菌菇产品" aria-label="输入关键词搜索产品">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">菌菇深加工 · 创意食材定制</span>
+          <h1 id="hero-title">91蘑菇制工厂</h1>
+          <p class="lead">我们把山野里的菌菇，做成厨房随时可用的好食材。91蘑菇制工厂从原料筛选、低温干制到调味菌酱研发，坚持小批次鲜制与可追溯出品，让每一朵菌菇的香气都被完整保留。</p>
+          <p>无论是餐饮门店需要的稳定供应，还是家庭餐桌想要的一点鲜味，91蘑菇制工厂都以标准化工艺与灵活定制给出答案。工厂年处理鲜菌能力稳定，常备干制、酱制与礼盒三大产品线。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products">浏览产品系列</a>
+            <a class="btn btn-ghost" href="#contact">获取合作方案</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1504545102780-26774c1bb073?auto=format&fit=crop&w=1000&q=70" alt="91蘑菇制工厂原料区整齐摆放的新鲜菌菇" loading="eager" width="1000" height="800">
+          <figcaption class="hero-badge"><strong>当日鲜制</strong>原料到成品不超过 36 小时</figcaption>
+        </figure>
+      </div>
+
+      <div class="stats" aria-label="工厂数据概览">
+        <ul>
+          <li><b>8 年</b><span>菌菇加工经验</span></li>
+          <li><b>26 款</b><span>常备菌菇制品</span></li>
+          <li><b>120+</b><span>餐饮合作门店</span></li>
+          <li><b>36h</b><span>鲜制周转周期</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="block" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">ABOUT THE FACTORY</span>
+        <h2 id="about-title">一间把菌菇当作主角的制工厂</h2>
+        <p>91蘑菇制工厂成立于 2016 年，起步于菌菇产区的初加工车间。我们相信菌菇不需要过度调味，关键在原料状态与处理节奏。于是工厂把重心放在筛选标准、温湿度控制与出品一致性上，让菌菇的本味成为产品的主角。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=800&q=70" alt="91蘑菇制工厂原料筛选台上的鲜香菇" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">原料标准</span>
+            <h3>只挑状态在线的鲜菌</h3>
+            <p>菌盖完整、菌褶干净、含水量适中是入库的基本门槛。原料到厂后按批次编号，记录产地、采收与温控数据，异常批次直接退回，不进入加工流程。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=800&q=70" alt="低温干制车间里摊放的菌菇切片" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">工艺控制</span>
+            <h3>低温慢干，香气不跑</h3>
+            <p>干制环节采用分段控温，先稳定表面水分再缓慢脱去内部水汽，避免高温焦化。成品复水性好，泡发后菌肉有弹性，适合汤品与焖炖类菜式。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=70" alt="91蘑菇制工厂调味菌酱的成品展示" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">研发能力</span>
+            <h3>按菜系定制菌酱风味</h3>
+            <p>研发组会根据客户菜单方向调整咸鲜平衡与油脂比例，提供小样试制。家常、火锅、面点三类应用场景各有对应配方，缩短门店上菜前的调试时间。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="block process" id="products" aria-labelledby="products-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">PRODUCT SERIES</span>
+        <h2 id="products-title">三大产品线，覆盖从后厨到餐桌</h2>
+        <p>91蘑菇制工厂的产品按使用场景划分：干制菌菇适合长时间熬煮与备货，调味菌酱适合快速出餐，季节礼盒适合节庆送礼。点击下方标签可以快速筛选，也可以在顶部搜索框输入关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="产品筛选">
+        <span class="label">按类别筛选：</span>
+        <button class="fbtn active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="fbtn" data-filter="dry" aria-pressed="false">干制菌菇</button>
+        <button class="fbtn" data-filter="sauce" aria-pressed="false">调味菌酱</button>
+        <button class="fbtn" data-filter="gift" aria-pressed="false">菌菇礼盒</button>
+      </div>
+
+      <div class="grid-3" id="productGrid">
+        <article class="card prod" data-cat="dry" data-name="原木香菇干 厚菇片">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="原木香菇干厚菇片产品实拍" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">干制菌菇</span>
+            <h3>原木香菇干 · 厚菇片</h3>
+            <p>选用厚肉香菇切片低温慢干，复水后菌香浓郁。适合煲汤、焖鸡与素高汤底，出汤清亮不浑浊，是后厨常备的基础款。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like aria-pressed="false" aria-label="喜欢原木香菇干">♡ <span class="num">128</span></button>
+              <span>规格 250g / 500g</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card prod" data-cat="sauce" data-name="鲜菌拌饭酱 家常咸鲜">
+          <img src="https://images.unsplash.com/photo-1472476443507-c7a5948772fc?auto=format&fit=crop&w=800&q=70" alt="鲜菌拌饭酱家常咸鲜口味成品" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">调味菌酱</span>
+            <h3>鲜菌拌饭酱 · 家常咸鲜</h3>
+            <p>以香菇与平菇打底，辅以少量豆瓣与香辛料，咸鲜中带一点回甘。拌饭、拌面、蘸菜都合适，开盖即用，适合出餐节奏快的门店。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like aria-pressed="false" aria-label="喜欢鲜菌拌饭酱">♡ <span class="num">206</span></button>
+              <span>规格 200g / 1kg</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card prod" data-cat="gift" data-name="四时菌菇礼盒 节庆款">
+          <img src="https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=800&q=70" alt="四时菌菇礼盒节庆款外包装" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">菌菇礼盒</span>
+            <h3>四时菌菇礼盒 · 节庆款</h3>
+            <p>四种干制菌菇组合装，配手写风说明卡，讲清泡发与搭配建议。外盒简洁耐看，适合企业团购与节日走访。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like aria-pressed="false" aria-label="喜欢四时菌菇礼盒">♡ <span class="num">94</span></button>
+              <span>规格 4 罐装</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card prod" data-cat="dry" data-name="羊肚菌干 整朵">
+          <img src="https://images.unsplash.com/photo-1559181567-c3190ca9959b?auto=format&fit=crop&w=800&q=70" alt="整朵羊肚菌干产品细节" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">干制菌菇</span>
+            <h3>羊肚菌干 · 整朵</h3>
+            <p>整朵保形，筛除碎末与杂质，泡发后纹理清晰。适合高端汤品与宴席菜，用量不必多，香气存在感明显。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like aria-pressed="false" aria-label="喜欢羊肚菌干">♡ <span class="num">167</span></button>
+              <span>规格 50g / 100g</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card prod" data-cat="sauce" data-name="菌菇火锅蘸酱 复合香辣">
+          <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=800&q=70" alt="菌菇火锅蘸酱复合香辣风味" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">调味菌酱</span>
+            <h3>菌菇火锅蘸酱 · 复合香辣</h3>
+            <p>菌菇碎粒与发酵辣椒复合，辣度中等、香气层次足。火锅蘸食之外，也可作为烧烤刷酱，批量装适合连锁门店使用。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like aria-pressed="false" aria-label="喜欢菌菇火锅蘸酱">♡ <span class="num">231</span></button>
+              <span>规格 500g / 2kg</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card prod" data-cat="gift" data-name="小份尝鲜菌菇组合">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=70" alt="小份尝鲜菌菇组合搭配蔬菜" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="chip">菌菇礼盒</span>
+            <h3>小份尝鲜菌菇组合</h3>
+            <p>三种小规格干菌组合，适合初次尝试或独居厨房。包装轻便，附泡发时间表，减少新手踩坑。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like aria-pressed="false" aria-label="喜欢小份尝鲜菌菇组合">♡ <span class="num">76</span></button>
+              <span>规格 3 袋装</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的产品，换个关键词试试，或直接联系我们的合作顾问。</p>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="block" id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">WORKFLOW</span>
+        <h2 id="process-title">从菌棚到成品，四步走完整个流程</h2>
+        <p>91蘑菇制工厂把加工拆成可复盘的四个环节，每个环节都有记录与抽检，出现问题时能快速定位批次，避免影响后续出品。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>原料验收</h3>
+          <p>核对产地与采收时间，抽检菌盖完整度与含水量，记录入厂温度，不合标准的原料当场退回。</p>
+        </div>
+        <div class="step">
+          <h3>清洗分切</h3>
+          <p>分区清洗减少交叉污染，按产品方向分切为整朵、厚片或碎粒，切面均匀便于后续控温。</p>
+        </div>
+        <div class="step">
+          <h3>低温干制与熬制</h3>
+          <p>干制走分段控温曲线；酱制采用分段投料熬制，控制水分活度，兼顾风味与保存稳定。</p>
+        </div>
+        <div class="step">
+          <h3>检测与包装</h3>
+          <p>成品完成感官、水分与微生物抽检，合格后进入包装线，打印批次信息，全程可追溯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="block" id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1506354666786-959d6d497f1a?auto=format&fit=crop&w=900&q=70" alt="91蘑菇制工厂研发厨房中正在试味的菌菇料理" loading="lazy" width="900" height="675">
+          <figcaption class="hero-badge" style="position:static;margin-top:.8rem;display:inline-block;">研发厨房每周固定试味，记录风味调整</figcaption>
+        </figure>
+        <div>
+          <span class="tag" style="display:inline-block;font-size:.78rem;letter-spacing:.12em;color:#c9762c;font-weight:700;margin-bottom:.4rem;">MUSHROOM NOTES</span>
+          <h2 id="story-title">菌菇笔记：关于泡发、火候与搭配</h2>
+          <p>很多客户第一次接触干制菌菇，最常问的是“要泡多久”。我们的建议是用常温水泡发，中途换一次水，泡发水静置后取上层清液入汤，菌香会更完整。急着下锅时可用温水缩短时间，但香气释放会略快一些。</p>
+          <p>火候方面，菌菇类食材耐煮，适合与肉类同炖；但调味菌酱本身已有咸鲜基础，下锅后应减少盐量，避免过咸掩盖菌香。91蘑菇制工厂在产品说明卡里都标注了建议用量，方便门店快速上手。</p>
+          <blockquote class="quote">“把菌菇处理好，比加很多调味料更重要。”——工厂研发组的日常共识</blockquote>
+          <p>我们也鼓励客户把使用反馈带回来。有面馆客户提出希望菌酱颗粒再小一点，研发组在一周内调整了切碎工序，后续批次的口感反馈明显更稳定。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="block process" id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">NEWS & UPDATES</span>
+        <h2 id="news-title">工厂动态与菌菇资讯</h2>
+        <p>以下内容围绕 91蘑菇制工厂的日常生产、产品迭代与菌菇食材趋势整理，帮助合作方了解我们的节奏。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-11-28">2026-11-28</time>
+          <div>
+            <h3>秋冬菌菇礼盒进入备货期</h3>
+            <p>节庆款四时菌菇礼盒已开始分批包装，企业团购可提前锁定排产档期，礼盒说明卡支持按客户需求替换文案。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-15">2026-11-15</time>
+          <div>
+            <h3>调味菌酱完成新一轮风味校准</h3>
+            <p>根据门店反馈，家常咸鲜口味下调了盐分比例，菌菇颗粒保留度提高，拌饭时口感更有层次。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026-10-30</time>
+          <div>
+            <h3>原料产区走访：记录一批厚肉香菇</h3>
+            <p>采购组完成产区走访，重点记录了采收窗口与温室控湿数据，为下一季干制产品的稳定供应做准备。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-12">2026-10-12</time>
+          <div>
+            <h3>小份尝鲜组合新增泡发表</h3>
+            <p>针对初次使用者，组合包装内加入泡发时间与搭配建议，减少因泡发不当造成的口感偏差。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto;">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于 91蘑菇制工厂的产品与合作的常见问题，点击展开查看。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">干制菌菇应该怎么泡发？<span class="ico">+</span></button>
+          <div class="faq-a"><p>建议用常温水浸泡 2 至 4 小时，中途换水一次。泡发水静置后取上层清液用于煲汤，底部沉淀弃用。急用时可换温水，但泡发时间不宜过长，以免香气流失过多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">调味菌酱的保存方式是怎样的？<span class="ico">+</span></button>
+          <div class="faq-a"><p>未开封常温避光保存即可，开盖后建议冷藏并在两周内用完。取用时请使用干燥洁净的餐具，避免水分带入影响风味与保存。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否支持餐饮门店的定制配方？<span class="ico">+</span></button>
+          <div class="faq-a"><p>支持。91蘑菇制工厂提供小样试制服务，可根据菜系方向调整咸鲜比例、辣度与颗粒大小。定制订单需提前沟通排产周期，建议预留充足时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">礼盒可以替换其中的单品吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>企业团购可按需求替换部分单品，具体以当季库存为准。说明卡文案也可定制，适合作为客户答谢与节日问候的伴手礼。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="block" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact">
+        <div class="contact-grid">
+          <div>
+            <span class="tag" style="display:inline-block;font-size:.78rem;letter-spacing:.12em;color:#f0b26b;font-weight:700;margin-bottom:.4rem;">COOPERATION</span>
+            <h2 id="contact-title">和 91蘑菇制工厂聊聊你的需求</h2>
+            <p>无论你是餐饮门店、食材渠道商，还是想为家人挑一份菌菇礼盒，都可以把需求写下来。我们会在工作日内回复，并附上产品资料与报价区间。</p>
+            <ul class="info">
+              <li><strong>合作邮箱</strong> hello@91mushroom-factory.example</li>
+              <li><strong>咨询电话</strong> 400-000-9191</li>
+              <li><strong>工厂地址</strong> 福建省古田县菌都产业园 91 号</li>
+              <li><strong>接待时间</strong> 周一至周六 09:00–17:30</li>
+            </ul>
+          </div>
+          <form class="form-row" id="contactForm" aria-label="合作咨询表单">
+            <input type="text" id="cName" placeholder="您的称呼" aria-label="您的称呼" required>
+            <input type="tel" id="cPhone" placeholder="联系电话" aria-label="联系电话" required>
+            <select id="cType" aria-label="咨询类型">
+              <option value="餐饮合作">餐饮门店合作</option>
+              <option value="渠道采购">渠道采购</option>
+              <option value="礼盒定制">礼盒定制</option>
+              <option value="其他咨询">其他咨询</option>
+            </select>
+            <textarea id="cMsg" rows="3" placeholder="简单说明需求，例如用量、口味方向" aria-label="需求说明"></textarea>
+            <button class="btn btn-primary" type="submit">提交咨询</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>91蘑菇制工厂</h3>
+        <p style="color:#9fb6a8;font-size:.88rem;">专注菌菇深加工与创意食材定制，以标准化工艺保留菌菇本味，服务餐饮与家庭厨房。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于工厂</a></li>
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#process">工艺流程</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>产品类别</h3>
+        <ul>
+          <li><a href="#products">干制菌菇</a></li>
+          <li><a href="#products">调味菌酱</a></li>
+          <li><a href="#products">菌菇礼盒</a></li>
+          <li><a href="#contact">定制配方</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与分享</h3>
+        <ul>
+          <li><a href="#contact">合作咨询</a></li>
+          <li><a href="#news">工厂动态</a></li>
+          <li>
+            <button class="copy-btn" id="copyBtn" type="button">复制链接</button>
+            <button class="share-btn" id="shareBtn" type="button">分享</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91蘑菇制工厂 · 保留所有权利</span>
+      <span>菌菇深加工 · 调味菌酱 · 季节礼盒</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">感谢关注</h3>
+    <p id="modalBody">需求已记录，我们会尽快与您联系。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var burger = document.getElementById('burger');
+  var mainnav = document.getElementById('mainnav');
+  if(burger && mainnav){
+    burger.addEventListener('click', function(){
+      var open = mainnav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    mainnav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mainnav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* modal */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, body){
+    if(!mask) return;
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add('show');
+  }
+  function closeModal(){
+    if(mask) mask.classList.remove('show');
+  }
+  if(modalClose) modalClose.addEventListener('click', closeModal);
+  if(mask) mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* likes */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    var numEl = btn.querySelector('.num');
+    var base = numEl ? parseInt(numEl.textContent, 10) : 0;
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      if(numEl){
+        numEl.textContent = pressed ? String(base) : String(base + 1);
+      }
+      showToast(pressed ? '已取消喜欢' : '已记录你的喜欢');
+    });
+  });
+
+  /* product filter */
+  var fbtns = document.querySelectorAll('.fbtn');
+  var prods = document.querySelectorAll('.prod');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var activeFilter = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var shown = 0;
+    prods.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var name = (card.getAttribute('data-name') || '') + ' ' + card.textContent;
+      var catOk = (activeFilter === 'all' || cat === activeFilter);
+      var kwOk = !keyword || name.toLowerCase().indexOf(keyword) !== -1;
+      var visible = catOk && kwOk;
+      card.classList.toggle('hidden', !visible);
+      if(visible) shown++;
+    });
+    if(emptyTip) emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  fbtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      fbtns.forEach(function(x){
+        x.classList.remove('active');
+        x.setAttribute('aria-pressed','false');
+      });
+      b.classList.add('active');
+      b.setAttribute('aria-pressed','true');
+      activeFilter = b.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  if(searchForm){
+    searchForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      keyword = (searchInput && searchInput.value ? searchInput.value : '').trim().toLowerCase();
+      applyFilter();
+      if(keyword){
+        showToast(keyword ? '已按“' + searchInput.value.trim() + '”筛选产品' : '请输入关键词');
+        var target = document.getElementById('products');
+        if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+      } else {
+        showToast('请输入关键词后再搜索');
+      }
+    });
+  }
+
+  /* faq */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(panel){
+        if(expanded){
+          panel.style.maxHeight = '0px';
+        } else {
+          panel.style.maxHeight = panel.scrollHeight + 'px';
+        }
+      }
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== btn){
+          other.setAttribute('aria-expanded','false');
+          var op = other.nextElementSibling;
+          if(op) op.style.maxHeight = '0px';
+        }
+      });
+    });
+  });
+
+  /* contact form */
+  var contactForm = document.getElementById('contactForm');
+  if(contactForm){
+    contactForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = (document.getElementById('cName').value || '').trim();
+      var phone = (document.getElementById('cPhone').value || '').trim();
+      if(!name || !phone){
+        showToast('请填写称呼与联系电话');
+        return;
+      }
+      openModal('咨询已提交', name + '，感谢你对 91蘑菇制工厂的关注。我们会在工作日内按你留下的联系方式回复，并附上产品资料与报价区间。');
+      contactForm.reset();
+    });
+  }
+
+  /* copy & share */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制');
+      }
+    });
+  }
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({
+          title: document.title,
+          text: '91蘑菇制工厂 · 菌菇深加工与创意食材定制',
+          url: window.location.href
+        }).catch(function(){});
+      } else {
+        showToast('已生成分享提示：复制地址栏链接即可分享');
+      }
+    });
+  }
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(!backTop) return;
+    if(window.scrollY > 500){
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  if(backTop){
+    backTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
